@@ -1,6 +1,8 @@
 # The Friday Cut — Black Friday deal finder
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Berthold-tech/blackfriday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Berthold-tech/blackfriday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A Black Friday deal finder with **58 real deals, checked on 28 Nov 2026**,
 across 10 categories and 6 stores (Amazon, Best Buy, Walmart, Target, Costco,
